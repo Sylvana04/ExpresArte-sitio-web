@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpresArte - Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body class="body-contacto">
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="imagenes/logoexpresarte.png" alt="Logo ExpresArte">
+            </a>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="sobreelexpresionismo.html">Sobre el expresionismo</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="talleresyexperiencias.html">Talleres y experiencias</a></li>
+                <li><a href="comunidadcreativa.html">Comunidad creativa</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <img src="imagenes/icono menu.png" alt="Menú" class="menu-icon">
+    </header>
+
+    <main class="contact-container">
+        <div class="contact-header">
+            <h1>CONTACTO</h1>
+            <p class="subtitle">Queremos escucharte: Comparte tus ideas, preguntas o propuestas.</p>
+        </div>
+        <div class="contact-form-wrapper">
+            <form class="contact-form" onsubmit="handleFormSubmit(event)">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" required></textarea>
+                </div>
+                <button type="submit" class="btn-enviar">ENVIAR</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer" style="position: relative; z-index: 1;">
+        <div class="footer-container">
+            <div class="footer-item">
+                <i class="fas fa-phone"></i>
+                <p>+52 999 123 4567</p>
+            </div>
+            <div class="footer-item social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+            <div class="footer-item">
+                <i class="fas fa-envelope"></i>
+                <p>contacto@expresarte.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ExpresArte – Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script para el menú de navegación
+        const navToggle = document.querySelector(".nav-toggle");
+        if (navToggle) {
+            const navMenu = document.querySelector(".nav ul");
+            navToggle.addEventListener("click", () => {
+                navMenu.classList.toggle("nav-menu_visible");
+            });
+        }
+
+        // Script para el formulario de contacto
+        function handleFormSubmit(event) {
+            event.preventDefault(); // Previene el envío real del formulario
+            alert('Tu mensaje fue enviado con éxito! Nos pondremos en contacto contigo.');
+            event.target.reset(); // Limpia el formulario
+        }
+    </script>
+</body>
+</html>

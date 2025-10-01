@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpresArte - Talleres y Experiencias</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        .main-header {
+            background-image: url('imagenes/talleresyexperiencias.jpg.png');
+            background-size: cover;
+            background-position: center;
+            height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main-header h1 {
+            color: #FFFFFF;
+            font-size: 4em;
+            transition: letter-spacing 0.5s ease, color 0.5s ease;
+        }
+
+        .main-header h1:hover {
+            letter-spacing: 10px;
+            color: #FFD60A;
+        }
+
+        .taller-card img {
+            height: 200px; /* Ajustado para consistencia */
+        }
+
+        .btn-inscribirme:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .experiencias-section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .experiencias-carousel-container {
+            position: relative;
+            max-width: 800px;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        .experiencias-carousel {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .experiencia-slide {
+            min-width: 100%;
+            box-sizing: border-box;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 10px;
+        }
+
+        .experiencia-slide img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .prev, .next {
+            cursor: pointer;
+            position: absolute;
+            top: 50%;
+            width: auto;
+            padding: 16px;
+            margin-top: -22px;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            transition: 0.6s ease;
+            border-radius: 0 3px 3px 0;
+            user-select: none;
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .prev {
+            left: 0;
+        }
+
+        .next {
+            right: 0;
+            border-radius: 3px 0 0 3px;
+        }
+
+        .prev:hover, .next:hover {
+            background-color: rgba(0,0,0,0.8);
+        }
+        .btn-participar {
+            background-color: #E63946;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .btn-participar:hover {
+            background-color: #d62839;
+        }
+        .experiencia-form button {
+            background-color: #1D3557;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .experiencia-form button:hover {
+            background-color: #457B9D;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="imagenes/logoexpresarte.png" alt="Logo ExpresArte">
+            </a>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="sobreelexpresionismo.html">Sobre el expresionismo</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="talleresyexperiencias.html">Talleres y experiencias</a></li>
+                <li><a href="comunidadcreativa.html">Comunidad creativa</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <img src="imagenes/icono menu.png" alt="Menú" class="menu-icon">
+    </header>
+
+    <main>
+        <header class="main-header">
+            <h1>TALLERES Y EXPERIENCIAS</h1>
+        </header>
+        
+        <section class="proximos-talleres">
+            <h2>PRÓXIMOS TALLERES</h2>
+            <div class="talleres-container">
+                <div class="taller-card">
+                    <img src="imagenes/imagen proximos talleres 1.png" alt="Taller de pintura">
+                    <h3>Expresionismo y emoción</h3>
+                    <p>Un taller para conectar con tus sentimientos a través del trazo libre..</p>
+                    <p class="fecha">08/10/2025.</p>
+                    <button class="btn-inscribirme" data-taller="Expresionismo y emoción" data-fecha="08/10/2025">Inscribirme</button>
+                </div>
+                <div class="taller-card">
+                    <img src="imagenes/imagen proximos talleres 2.png" alt="Taller de escultura">
+                    <h3>Colores que gritan</h3>
+                    <p>Taller práctico para experimentar con gamas intensas y contrastes expresionistas..</p>
+                    <p class="fecha">21/10/2025.</p>
+                    <button class="btn-inscribirme" data-taller="Colores que gritan" data-fecha="21/10/2025">Inscribirme</button>
+                </div>
+                <div class="taller-card">
+                    <img src="imagenes/imagen proximos talleres 3.png" alt="Taller de fotografía">
+                    <h3>El expresionismo en movimiento</h3>
+                    <p>Taller interdisciplinario: pintura + música. (pintar al ritmo de sonidos intensos).</p>
+                    <p class="fecha">06/11/2025.</p>
+                    <button class="btn-inscribirme" data-taller="El expresionismo en movimiento" data-fecha="06/11/2025">Inscribirme</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="talleres-pasados">
+            <h2>Talleres pasados</h2>
+            <div class="talleres-container">
+                <div class="taller-card">
+                    <img src="imagenes/elexpresionismodigital.png" alt="Taller de expresionismo digital">
+                    <h3>El expresionismo digital</h3>
+                    <p>Experimentamos con herramientas digitales para reinterpretar el expresionismo en el arte contemporáneo.</p>
+                    <p><b>10/06/2025</b></p>
+                    <button class="btn-ver-resumen" data-modal-target="#resumen-modal-1">Ver resumen</button>
+                </div>
+                <div class="taller-card">
+                    <img src="imagenes/Cineexpresionista.png" alt="Taller de cine expresionista">
+                    <h3>Cine expresionista: El gabinete del Dr. Caligari</h3>
+                    <p>Una experiencia inmersiva con proyección y análisis de uno de los filmes más icónicos del expresionismo alemán.</p>
+                    <p><b>08/07/2025</b></p>
+                    <button class="btn-ver-resumen" data-modal-target="#resumen-modal-2">Ver resumen</button>
+                </div>
+                <div class="taller-card">
+                    <img src="imagenes/coloresdelalma.png" alt="Taller de colores del alma">
+                    <h3>Colores del alma</h3>
+                    <p>Taller centrado en el uso del color como medio espiritual y emocional en la creación artística.</p>
+                    <p><b>10/08/2025</b></p>
+                    <button class="btn-ver-resumen" data-modal-target="#resumen-modal-3">Ver resumen</button>
+                </div>
+            </div>
+        </section>
+        <section class="experiencias-section">
+            <h2 style="color: #E63946;">EXPERIENCIAS</h2>
+            <div class="experiencias-carousel-container">
+                <div class="experiencias-carousel">
+                    <div class="experiencia-slide">
+                        <img src="imagenes/cineexpresionistaenpantallagrande.png" alt="Cine expresionista en pantalla grande">
+                        <h3>Cine expresionista en pantalla grande</h3>
+                        <p>Sumérgete en la atmósfera única del cine expresionista alemán con una proyección en alta calidad y un análisis posterior para desentrañar sus secretos.</p>
+                        <button class="btn-participar" data-modal-target="#experiencia-modal-1">Participar</button>
+                    </div>
+                    <div class="experiencia-slide">
+                        <img src="imagenes/galeriavirtualexpresionista.png" alt="Galería virtual expresionista">
+                        <h3>Galería virtual expresionista</h3>
+                        <p>Explora una colección curada de obras maestras del expresionismo desde la comodidad de tu hogar, con comentarios interactivos y detalles en alta resolución.</p>
+                        <button class="btn-participar" data-modal-target="#experiencia-modal-2">Participar</button>
+                    </div>
+                    <div class="experiencia-slide">
+                        <img src="imagenes/pinturaenvivoemocionesallienzo.png" alt="Pintura en vivo: emociones al lienzo">
+                        <h3>Pintura en vivo: emociones al lienzo</h3>
+                        <p>Sé testigo del proceso creativo en estado puro. Un artista invitado pintará una obra de gran formato en vivo, explicando su técnica y su conexión emocional con el lienzo.</p>
+                        <button class="btn-participar" data-modal-target="#experiencia-modal-3">Participar</button>
+                    </div>
+                </div>
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal de Inscripción -->
+    <div id="inscripcionModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 id="modal-title">Inscripción a Taller</h2>
+            <form id="inscripcionForm" class="modal-form">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" required>
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required>
+                <input type="hidden" id="tallerName" name="tallerName">
+                <input type="hidden" id="tallerFecha" name="tallerFecha">
+                <button type="submit">Confirmar Inscripción</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modales de Resumen de Talleres Pasados -->
+    <div id="resumen-modal-1" class="modal">
+        <div class="modal-content resumen-modal-content">
+            <span class="close-button">&times;</span>
+            <img src="imagenes/elexpresionismodigital.png" alt="Taller de expresionismo digital" class="resumen-modal-image">
+            <h3>El expresionismo digital</h3>
+            <p>Un taller intensivo donde exploramos cómo las nuevas tecnologías pueden dialogar con los principios del expresionismo...</p>
+            <p class="fecha"><b>10/06/2025</b></p>
+            <div class="testimonios-section">
+                <h4>Testimonios:</h4>
+                <blockquote>
+                    <p>"Nunca había pintado digitalmente y descubrí una nueva forma de expresarme."</p>
+                    <footer>- Ana R.</footer>
+                </blockquote>
+                <blockquote>
+                    <p>"El taller me ayudó a ver cómo el arte clásico puede dialogar con la tecnología."</p>
+                    <footer>- Luis P.</footer>
+                </blockquote>
+                <blockquote>
+                    <p>"Me inspiró a crear mi primera obra en formato digital."</p>
+                    <footer>- Marta S.</footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+    <div id="resumen-modal-2" class="modal">
+        <div class="modal-content resumen-modal-content">
+            <span class="close-button">&times;</span>
+            <img src="imagenes/Cineexpresionista.png" alt="Taller de cine expresionista" class="resumen-modal-image">
+            <h3>Cine expresionista: El gabinete del Dr. Caligari</h3>
+            <p>Una noche dedicada al cine como forma de arte expresionista. Proyectamos la obra maestra de Robert Wiene...</p>
+            <p class="fecha"><b>08/07/2025</b></p>
+            <div class="testimonios-section">
+                <h4>Testimonios:</h4>
+                <blockquote>
+                    <p>"Ver 'El gabinete del Dr. Caligari' en pantalla grande y luego analizarla fue una experiencia única."</p>
+                    <footer>- Carlos M.</footer>
+                </blockquote>
+                <blockquote>
+                    <p>"Entendí mucho mejor el impacto del cine expresionista en la historia del cine."</p>
+                    <footer>- Sofía L.</footer>
+                </blockquote>
+                <blockquote>
+                    <p>"El análisis post-proyección me abrió los ojos a detalles que nunca habría notado."</p>
+                    <footer>- Javier G.</footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+    <div id="resumen-modal-3" class="modal">
+        <div class="modal-content resumen-modal-content">
+            <span class="close-button">&times;</span>
+            <img src="imagenes/coloresdelalma.png" alt="Taller de colores del alma" class="resumen-modal-image">
+            <h3>Colores del alma</h3>
+            <p>Inspirado en la visión de Kandinsky, este taller se centró en la conexión entre el color, la emoción y la espiritualidad...</p>
+            <p class="fecha"><b>10/08/2025</b></p>
+            <div class="testimonios-section">
+                <h4>Testimonios:</h4>
+                <blockquote>
+                    <p>"Aprendí a usar el color para contar historias y transmitir emociones, fue muy liberador."</p>
+                    <footer>- Lucía F.</footer>
+                </blockquote>
+                <blockquote>
+                    <p>"Un taller muy introspectivo. Me conectó con mi paleta de colores personal."</p>
+                    <footer>- Marcos V.</footer>
+                </blockquote>
+                <blockquote>
+                    <p>"La teoría del color de Kandinsky cobró vida en mis propias manos. ¡Increíble!"</p>
+                    <footer>- Elena B.</footer>
+                </blockquote>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modales de Experiencias -->
+    <div id="experiencia-modal-1" class="modal">
+        <div class="modal-content">
+            <h3 style="color: #E63946;">Cine expresionista en pantalla grande</h3>
+            <p><strong>Detalles:</strong> Proyección de una película clásica del cine expresionista (rotamos entre "El gabinete del Dr. Caligari", "Nosferatu" y "Metrópolis"), seguida de una sesión de análisis y debate guiada por un experto. Incluye palomitas y bebida.</p>
+            <p><strong>Duración:</strong> 2.5 horas.</p>
+            <p><em>¡Prepárate para un viaje a las sombras y los sueños del cine clásico!</em></p>
+            <form class="experiencia-form">
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <button type="submit">Registrarme</button>
+            </form>
+            <p class="confirmation-message" style="display:none;">¡Te has registrado con éxito! Prepárate para un viaje a las sombras y los sueños del cine clásico.</p>
+        </div>
+    </div>
+    <div id="experiencia-modal-2" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 style="color: #E63946;">Galería virtual expresionista</h3>
+            <p><strong>Detalles:</strong> Acceso a una plataforma online exclusiva con un tour virtual 360° por una galería digital. Podrás hacer clic en las obras para ver información detallada, análisis de estilo y la biografía de los artistas.</p>
+            <p><strong>Duración:</strong> A tu propio ritmo (contenido estimado de 1 hora).</p>
+            <p><em>¡El arte te espera! Disfruta de este recorrido único por la historia del expresionismo.</em></p>
+            <form class="experiencia-form">
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <button type="submit">Registrarme</button>
+            </form>
+            <p class="confirmation-message" style="display:none;">¡Te has registrado con éxito! Prepárate para explorar la galería virtual.</p>
+        </div>
+    </div>
+    <div id="experiencia-modal-3" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h3 style="color: #E63946;">Pintura en vivo: emociones al lienzo</h3>
+            <p><strong>Detalles:</strong> Sesión de pintura en vivo con un artista expresionista contemporáneo. Incluye una charla introductoria, el proceso de creación de la obra y una ronda de preguntas y respuestas al finalizar.</p>
+            <p><strong>Duración:</strong> 2 horas.</p>
+            <p><em>¡Conectarás con el arte de una forma irrepetible! No te pierdas esta explosión de creatividad.</em></p>
+            <form class="experiencia-form">
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <button type="submit">Registrarme</button>
+            </form>
+            <p class="confirmation-message" style="display:none;">¡Te has registrado con éxito! Prepárate para conectar con el arte de una forma irrepetible.</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-item">
+                <i class="fas fa-phone"></i>
+                <p>+52 999 123 4567</p>
+            </div>
+            <div class="footer-item social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+            <div class="footer-item">
+                <i class="fas fa-envelope"></i>
+                <p>contacto@expresarte.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ExpresArte – Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // --- Script para el menú hamburguesa ---
+            const navToggle = document.querySelector(".menu-icon");
+            const navMenu = document.querySelector(".nav ul");
+
+            if (navToggle) {
+                navToggle.addEventListener("click", () => {
+                    navMenu.classList.toggle("nav-menu_visible");
+                });
+            }
+
+            // --- Script para Modal de Inscripción ---
+            const inscripcionModal = document.getElementById("inscripcionModal");
+            const inscripcionButtons = document.querySelectorAll(".btn-inscribirme");
+            const modalTitle = document.getElementById("modal-title");
+            const tallerNameInput = document.getElementById("tallerName");
+            const tallerFechaInput = document.getElementById("tallerFecha");
+
+            inscripcionButtons.forEach(button => {
+                button.addEventListener("click", function() {
+                    const taller = this.getAttribute("data-taller");
+                    const fecha = this.getAttribute("data-fecha");
+
+                    modalTitle.textContent = "Inscripción a " + taller;
+                    tallerNameInput.value = taller;
+                    tallerFechaInput.value = fecha;
+
+                    inscripcionModal.style.display = "block";
+                });
+            });
+
+            // --- Script para Modales de Resumen ---
+            const resumenButtons = document.querySelectorAll(".btn-ver-resumen");
+            resumenButtons.forEach(button => {
+                button.addEventListener("click", function() {
+                    const modalId = this.getAttribute("data-modal-target");
+                    const modal = document.querySelector(modalId);
+                    if (modal) {
+                        modal.style.display = "block";
+                    }
+                });
+            });
+
+            // --- Script para Modales de Experiencias ---
+            const experienciaButtons = document.querySelectorAll(".btn-participar");
+            experienciaButtons.forEach(button => {
+                button.addEventListener("click", function() {
+                    const modalId = this.getAttribute("data-modal-target");
+                    const modal = document.querySelector(modalId);
+                    if (modal) {
+                        modal.style.display = "block";
+                    }
+                });
+            });
+
+            // --- Script general para cerrar modales ---
+            const closeButtons = document.querySelectorAll(".modal .close-button");
+            closeButtons.forEach(button => {
+                button.addEventListener("click", function() {
+                    this.closest(".modal").style.display = "none";
+                });
+            });
+
+            window.addEventListener("click", function(event) {
+                if (event.target.classList.contains("modal")) {
+                    event.target.style.display = "none";
+                }
+            });
+            
+            // --- Script para el formulario de inscripción ---
+            const inscripcionForm = document.getElementById("inscripcionForm");
+            if(inscripcionForm){
+                inscripcionForm.addEventListener("submit", function(event) {
+                    event.preventDefault();
+                    const taller = tallerNameInput.value;
+                    alert("Ya estás inscrito al taller " + taller + ".");
+                    inscripcionModal.style.display = "none";
+                    this.reset();
+                });
+            }
+
+            // --- Script para el carrusel de experiencias ---
+            const carousel = document.querySelector('.experiencias-carousel');
+            const slides = document.querySelectorAll('.experiencia-slide');
+            const prevButton = document.querySelector('.prev');
+            const nextButton = document.querySelector('.next');
+            let currentIndex = 0;
+
+            function showSlide(index) {
+                if(slides.length === 0) return;
+                const slideWidth = slides[0].getBoundingClientRect().width;
+                if (index >= slides.length) {
+                    currentIndex = 0;
+                } else if (index < 0) {
+                    currentIndex = slides.length - 1;
+                }
+                carousel.style.transform = `translateX(${-currentIndex * slideWidth}px)`;
+            }
+
+            if(nextButton && prevButton){
+                nextButton.addEventListener('click', () => {
+                    currentIndex++;
+                    showSlide(currentIndex);
+                });
+
+                prevButton.addEventListener('click', () => {
+                    currentIndex--;
+                    showSlide(currentIndex);
+                });
+            }
+
+            // Recalculate slide width on window resize
+            window.addEventListener('resize', () => {
+                showSlide(currentIndex);
+            });
+
+            // --- Script para el formulario de experiencias ---
+            const experienciaForms = document.querySelectorAll(".experiencia-form");
+            experienciaForms.forEach(form => {
+                form.addEventListener("submit", function(event) {
+                    event.preventDefault();
+                    this.style.display = "none";
+                    this.nextElementSibling.style.display = "block";
+                });
+            });
+        });
+    </script>
+</body>
+</html>

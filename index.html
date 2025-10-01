@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpresArte - El Arte que Nace de la Emoción</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        .taller-card img {
+            height: 300px;
+        }
+        .hero {
+            height: 80vh;
+        }
+        .hero-buttons .btn {
+            padding: 20px 45px;
+            font-size: 1.2rem;
+        }
+        .btn-primary:hover {
+            background-color: #ffc107;
+        }
+        .btn-secondary:hover {
+            background-color: #c12e3a;
+        }
+        .intro-section p {
+            font-size: 1.8rem;
+        }
+        @keyframes fadeInSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .hero-content h1 {
+            animation: fadeInSlideUp 1s ease-out forwards;
+            font-size: 3.5rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="imagenes/logoexpresarte.png" alt="Logo ExpresArte">
+            </a>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="sobreelexpresionismo.html">Sobre el expresionismo</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="talleresyexperiencias.html">Talleres y experiencias</a></li>
+                <li><a href="comunidadcreativa.html">Comunidad creativa</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <img src="imagenes/icono menu.png" alt="Menú" class="menu-icon">
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>EL ARTE QUE NACE DE LA EMOCIÓN</h1>
+                <div class="hero-buttons">
+                    <a href="galeria.html" class="btn btn-primary">Explora la galería</a>
+                    <a href="comunidadcreativa.html" class="btn btn-secondary">Únete a la comunidad</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro-section">
+            <p>Bienvenido a ExpresArte, un rincón digital dedicado a la pasión y la intensidad del expresionismo. Aquí encontrarás una galería de obras vibrantes, talleres para despertar tu creatividad y una comunidad de artistas que, como tú, buscan plasmar sus emociones en el lienzo. Sumérgete, explora y deja que el arte hable por sí mismo.</p>
+        </section>
+
+         <section class="ultimas-obras">
+            <h2>ÚLTIMAS OBRAS DE USUARIOS</h2>
+            <div class="carousel-container">
+                <div class="carousel-slides">
+                    <div class="carousel-slide">
+                        <img src="imagenes/imagen ultimas obras de usuarios 1.png" alt="Obra de usuario 1">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="imagenes/imagen ultimas obras de usuarios 2.png" alt="Obra de usuario 2">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="imagenes/imagen ultimas obras de usuarios 3.png" alt="Obra de usuario 3">
+                    </div>
+                </div>
+                <button class="carousel-button prev">&#10094;</button>
+                <button class="carousel-button next">&#10095;</button>
+            </div>
+        </section>
+
+        <section class="proximos-talleres">
+            <h2>PRÓXIMOS TALLERES</h2>
+            <div class="talleres-container">
+                <div class="taller-card">
+                    <img src="imagenes/imagen proximos talleres 1.png" alt="Taller de pintura">
+                    <h3>Expresionismo y emoción</h3>
+                    <p>Un taller para conectar con tus sentimientos a través del trazo libre..</p>
+                    <p class="fecha">08/10/2025.</p>
+                    <button class="btn-inscribirme" data-taller="Expresionismo y emoción" data-fecha="08/10/2025">Inscribirme</button>
+                </div>
+                <div class="taller-card">
+                    <img src="imagenes/imagen proximos talleres 2.png" alt="Taller de escultura">
+                    <h3>Colores que gritan</h3>
+                    <p>Taller práctico para experimentar con gamas intensas y contrastes expresionistas..</p>
+                    <p class="fecha">21/10/2025.</p>
+                    <button class="btn-inscribirme" data-taller="Colores que gritan" data-fecha="21/10/2025">Inscribirme</button>
+                </div>
+                <div class="taller-card">
+                    <img src="imagenes/imagen proximos talleres 3.png" alt="Taller de fotografía">
+                    <h3>El expresionismo en movimiento</h3>
+                    <p>Taller interdisciplinario: pintura + música. (pintar al ritmo de sonidos intensos).</p>
+                    <p class="fecha">06/11/2025.</p>
+                    <button class="btn-inscribirme" data-taller="El expresionismo en movimiento" data-fecha="06/11/2025">Inscribirme</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="galeria-destacada">
+            <h2>GALERÍA DESTACADA</h2>
+            <div class="galeria-container">
+                <div class="galeria-card">
+                    <img src="imagenes/el grito - home.jpg" alt="Obra destacada 1">
+                    <div class="galeria-card-info">
+                        <h4>El grito</h4>
+                        <p>Edvard Munch, 1893</p>
+                    </div>
+                </div>
+                <div class="galeria-card">
+                    <img src="imagenes/la noche estrellada - home.jpg" alt="Obra destacada 2">
+                    <div class="galeria-card-info">
+                        <h4>La noche estrellada</h4>
+                        <p>Vicent Van Gogh, 1889</p>
+                    </div>
+                </div>
+                <div class="galeria-card">
+                    <img src="imagenes/composicion VII - home.jpg" alt="Obra destacada 3">
+                    <div class="galeria-card-info">
+                        <h4>Composición VII</h4>
+                        <p>Wassily Kandinsky, 1913</p>
+                    </div>
+                </div>
+            </div>
+            <a href="galeria.html" class="btn-ver-mas">Ver más en la galería</a>
+        </section>
+
+    </main>
+
+    <!-- El Modal de Inscripción -->
+    <div id="inscripcionModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2 id="modal-title">Inscripción a Taller</h2>
+            <form id="inscripcionForm" class="modal-form">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required>
+
+                <input type="hidden" id="tallerName" name="tallerName">
+                <input type="hidden" id="tallerFecha" name="tallerFecha">
+
+                <button type="submit">Confirmar Inscripción</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-item">
+                <i class="fas fa-phone"></i>
+                <p>+52 999 123 4567</p>
+            </div>
+            <div class="footer-item social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+            <div class="footer-item">
+                <i class="fas fa-envelope"></i>
+                <p>contacto@expresarte.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ExpresArte – Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script>
+        const navToggle = document.querySelector(".nav-toggle");
+        const navMenu = document.querySelector(".nav ul");
+
+        if (navToggle) {
+            navToggle.addEventListener("click", () => {
+                navMenu.classList.toggle("nav-menu_visible");
+
+                if (navMenu.classList.contains("nav-menu_visible")) {
+                    navToggle.setAttribute("aria-label", "Cerrar menú");
+                } else {
+                    navToggle.setAttribute("aria-label", "Abrir menú");
+                }
+            });
+        }
+
+        // Modal de Inscripción
+        const inscripcionModal = document.getElementById("inscripcionModal");
+        const closeButton = document.querySelector("#inscripcionModal .close-button");
+        const inscripcionButtons = document.querySelectorAll(".btn-inscribirme");
+        const inscripcionForm = document.getElementById("inscripcionForm");
+        const modalTitle = document.getElementById("modal-title");
+        const tallerNameInput = document.getElementById("tallerName");
+        const tallerFechaInput = document.getElementById("tallerFecha");
+
+        inscripcionButtons.forEach(button => {
+            button.onclick = function() {
+                const taller = button.getAttribute("data-taller");
+                const fecha = button.getAttribute("data-fecha");
+
+                modalTitle.textContent = "Inscripción a " + taller;
+                tallerNameInput.value = taller;
+                tallerFechaInput.value = fecha;
+
+                inscripcionModal.style.display = "block";
+            }
+        });
+
+        closeButton.onclick = function() {
+            inscripcionModal.style.display = "none";
+        }
+
+        window.onclick = function(event) {
+            if (event.target == inscripcionModal) {
+                inscripcionModal.style.display = "none";
+            }
+        }
+
+        inscripcionForm.onsubmit = function(event) {
+            event.preventDefault();
+            const taller = tallerNameInput.value;
+            const fecha = tallerFechaInput.value;
+            alert("Ya estás inscrito al taller " + taller + " en la fecha " + fecha + ".");
+            inscripcionModal.style.display = "none";
+            inscripcionForm.reset();
+        }
+
+        // Carousel
+        const slidesContainer = document.querySelector('.carousel-slides');
+        const allSlides = document.querySelectorAll('.carousel-slide');
+        const prevButton = document.querySelector('.carousel-button.prev');
+        const nextButton = document.querySelector('.carousel-button.next');
+
+        if (slidesContainer) {
+            let currentIndex = 0;
+
+            function updateCarousel() {
+                if(allSlides.length === 0) return;
+                const slideWidth = allSlides[0].clientWidth;
+                slidesContainer.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+            }
+
+            prevButton.addEventListener('click', () => {
+                currentIndex = (currentIndex > 0) ? currentIndex - 1 : allSlides.length - 1;
+                updateCarousel();
+            });
+
+            nextButton.addEventListener('click', () => {
+                currentIndex = (currentIndex < allSlides.length - 1) ? currentIndex + 1 : 0;
+                updateCarousel();
+            });
+
+            window.addEventListener('resize', updateCarousel);
+
+            // Initialize carousel
+            updateCarousel();
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpresArte - Comunidad Creativa</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content h1 {
+            animation: fadeInUp 1s ease-out forwards;
+        }
+
+        .hero-content p {
+            animation: fadeInUp 1s ease-out 0.5s forwards;
+            opacity: 0; /* Start with opacity 0 to avoid flash of unstyled content */
+        }
+        .close-button {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            width: 55px;
+            height: 55px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="imagenes/logoexpresarte.png" alt="Logo ExpresArte">
+            </a>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="sobreelexpresionismo.html">Sobre el expresionismo</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="talleresyexperiencias.html">Talleres y experiencias</a></li>
+                <li><a href="comunidadcreativa.html">Comunidad creativa</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-comunidad">
+            <div class="hero-content">
+                <h1>COMUNIDAD CREATIVA</h1>
+                <p>Un espacio para compartir y descubrir obras inspiradas en el expresionismo</p>
+            </div>
+        </section>
+
+        <section class="gallery-comunidad">
+            <div class="gallery-grid">
+                <div class="obra-card">
+                    <img src="imagenes/rostrodeansiedad.png" alt="Obra de usuario: Rostro de ansiedad">
+                    <div class="obra-info">
+                        <h3>Rostro de ansiedad</h3>
+                        <p>Ana R.</p>
+                    </div>
+                </div>
+                <div class="obra-card">
+                    <img src="imagenes/fragmentoscotidianos.jpg.png" alt="Obra de usuario: Fragmentos cotidianos">
+                    <div class="obra-info">
+                        <h3>Fragmentos cotidianos</h3>
+                        <p>Carlos M.</p>
+                    </div>
+                </div>
+                <div class="obra-card">
+                    <img src="imagenes/gritointerior.png" alt="Obra de usuario: Grito interior">
+                    <div class="obra-info">
+                        <h3>Grito interior</h3>
+                        <p>Valeria G.</p>
+                    </div>
+           c     </div>
+                <div class="obra-card">
+                    <img src="imagenes/reunionincomoda.png" alt="Obra de usuario: Reunión incómoda">
+                    <div class="obra-info">
+                        <h3>Reunión incómoda</h3>
+                        <p>Sofía L.</p>
+                    </div>
+                </div>
+                <div class="obra-card">
+                    <img src="imagenes/identidadesensombra.jpg.png" alt="Obra de usuario: Identidades en sombra">
+                    <div class="obra-info">
+                        <h3>Identidades en sombra</h3>
+                        <p>Diego P.</p>
+                    </div>
+                </div>
+                <div class="obra-card">
+                    <img src="imagenes/dialogodistorsionado.jpg.png" alt="Obra de usuario: Diálogo distorsionado">
+                    <div class="obra-info">
+                        <h3>Diálogo distorsionado</h3>
+                        <p>Marta S.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-comunidad">
+            <button id="uploadBtn" class="btn-subir-obra">Sube tu obra</button>
+            <p class="texto-final">Comparte tu visión, inspírate con otros y sé parte de la comunidad expresionista.</p>
+        </section>
+    </main>
+
+    <!-- El Modal -->
+    <div id="uploadModal" class="modal">
+        <div class="modal-content">
+            <img src="imagenes/icono cerrar.png" alt="Cerrar" class="close-button">
+            <h2>Sube tu obra</h2>
+            <form class="modal-form" onsubmit="alert('¡Gracias por compartir tu obra!'); event.preventDefault(); closeModal();">
+                <label for="fullName">Nombre completo</label>
+                <input type="text" id="fullName" name="fullName" required>
+                
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" required>
+                
+                <label for="artwork">Sube tu imagen</label>
+                <input type="file" id="artwork" name="artwork" accept="image/*" required>
+                
+                <button type="submit">Enviar Obra</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-item">
+                <i class="fas fa-phone"></i>
+                <p>+52 999 123 4567</p>
+            </div>
+            <div class="footer-item social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+            <div class="footer-item">
+                <i class="fas fa-envelope"></i>
+                <p>contacto@expresarte.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ExpresArte – Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script para el menú de navegación (si es necesario)
+        const navToggle = document.querySelector(".nav-toggle");
+        if (navToggle) {
+            const navMenu = document.querySelector(".nav ul");
+            navToggle.addEventListener("click", () => {
+                navMenu.classList.toggle("nav-menu_visible");
+            });
+        }
+
+        // Script para el modal
+        const modal = document.getElementById("uploadModal");
+        const btn = document.getElementById("uploadBtn");
+        const span = document.getElementsByClassName("close-button")[0];
+
+        function closeModal() {
+            modal.style.display = "none";
+        }
+
+        btn.onclick = function() {
+            modal.style.display = "block";
+        }
+
+        span.onclick = function() {
+            closeModal();
+        }
+
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>

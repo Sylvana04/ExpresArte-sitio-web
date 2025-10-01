@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExpresArte - Sobre el Expresionismo</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        .artista-card {
+            background-color: #e0e0e0;
+        }
+
+        .timeline-container {
+            position: relative;
+            width: 80%;
+            margin: 50px auto;
+        }
+
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            width: 4px;
+            height: 100%;
+            background: #ddd;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            width: 50%;
+            padding: 20px 40px;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            padding-right: 60px;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            padding-left: 60px;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: #fff;
+            border: 4px solid #ddd;
+        }
+
+        .timeline-item:nth-child(odd)::after {
+            right: -14px;
+        }
+
+        .timeline-item:nth-child(even)::after {
+            left: -14px;
+        }
+        .timeline-section::before {
+            display: none;
+        }
+        .artista-card img {
+            border: 10px solid #fff;
+            border-bottom-width: 45px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            width: 100%;
+        }
+        .artista-card {
+            min-width: 300px;
+            width: 25%;
+        }
+        .artista-info {
+            padding: 10px;
+        }
+        .timeline-content p {
+            font-size: 1.1rem;
+        }
+        .timeline-content h4 {
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="index.html">
+                <img src="imagenes/logoexpresarte.png" alt="Logo ExpresArte">
+            </a>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="sobreelexpresionismo.html">Sobre el expresionismo</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="talleresyexperiencias.html">Talleres y experiencias</a></li>
+                <li><a href="comunidadcreativa.html">Comunidad creativa</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <img src="imagenes/icono menu.png" alt="Menú" class="menu-icon">
+    </header>
+
+    <main>
+        <section class="hero-expresionismo">
+            <div class="hero-content">
+                <div class="marquee-container">
+                    <h1 class="sliding-text">SOBRE EL EXPRESIONISMO</h1>
+                </div>
+            </div>
+        </section>
+
+        <section class="contenido-expresionismo">
+            <p>
+                <span class="highlight">El expresionismo</span> fue una vanguardia artística surgida en Alemania a inicios del siglo XX, cuyo objetivo era transmitir emociones y estados internos más que representar la realidad de forma objetiva. Sus artistas usaron colores intensos, formas distorsionadas y composiciones dramáticas para expresar sentimientos como la angustia, la pasión o la rebeldía.
+            </p>
+            <p>
+                Más que copiar el mundo exterior, buscaba mostrar el mundo interior del ser humano y su experiencia frente a la modernidad, la guerra y los cambios sociales.
+            </p>
+        </section>
+
+        <section class="timeline-section">
+            <div class="timeline-container">
+                <div class="timeline-item color-rojo">
+                    <div class="timeline-year">1905</div>
+                    <div class="timeline-content">
+                        <p>En Dresde, Alemania, un grupo de jóvenes artistas (Kirchner, Heckel, ShmidtRottluff, Bleyl) crea Die Brücke ("El Puente"), con la intención de romper con el academicismo y representar emociones intensas a través de colores vibrantes y formas distorsionadas.</p>
+                        <h4>Fundación de Die Brücke.</h4>
+                    </div>
+                </div>
+                <div class="timeline-item color-amarillo">
+                    <div class="timeline-year">1911</div>
+                    <div class="timeline-content">
+                        <p>En Múnich surge Der Blaue Reiter ("El jinete azul") liderado por Wassily Kandinsky y Franz Marc. Este grupo buscaba un arte más espiritual, abstracto y libre, con un uso simbólico del color y la forma.</p>
+                        <h4>Fundación de Der Blaue Reiter.</h4>
+                    </div>
+                </div>
+                <div class="timeline-item color-rojo">
+                    <div class="timeline-year">1914</div>
+                    <div class="timeline-content">
+                        <p>La guerra marcó profundamente el expresionismo. Muchos artistas fueron movilizados y su obra comenzó a reflejar la violencia, el dolor y la alineación de la época. El movimiento también se extendió a la literatura, la música, el cine y el teatro.</p>
+                        <h4>Impacto de la primera guerra mundial.</h4>
+                    </div>
+                </div>
+                <div class="timeline-item color-amarillo">
+                    <div class="timeline-year">1920</div>
+                    <div class="timeline-content">
+                        <p>Películas como El gabinete del Dr. Caligari (1920) y Nosferatu (1922) consolidaron el expresionismo cinematográfico, con decorados deformados, atmósferas oscuras y temáticas psicológicas.</p>
+                        <h4>Expresionismo en el cine alemán.</h4>
+                    </div>
+                </div>
+                <div class="timeline-item color-rojo">
+                    <div class="timeline-year">1933</div>
+                    <div class="timeline-content">
+                        <p>Con la llegada del nazismo al poder, el expresionismo fue catalogado como "arte degenerado" (Entartete Kunst) Muchas obras fueron censuradas y destruidas, y los artistas perseguidos o forzados al exilio.</p>
+                        <h4>Fin del movimiento en Alemania.</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="artistas-destacados">
+            <h2>ARTISTAS DESTACADOS</h2>
+            <div class="artistas-container">
+                <div class="artista-card">
+                    <img src="imagenes/Edvardmunch.jpg.png" alt="Retrato de Edvard Munch">
+                    <div class="artista-info">
+                        <h3>Edvard Munch (1863-1944)</h3>
+                        <p>Pintor noruego precursor del expresionismo. En su obra más famosa, El grito, transmitió la angustia existencial y el sufrimiento humano, influyendo en toda una generación de artistas.</p>
+                        <button class="btn-ver-mas-artista" onclick="window.open('https://www.google.com/search?q=Edvard+Munch', '_blank')">Ver más</button>
+                    </div>
+                </div>
+                <div class="artista-card">
+                    <img src="imagenes/ErnstLudwigKirchner.jpg" alt="Retrato de Ernst Ludwig Kirchner">
+                    <div class="artista-info">
+                        <h3>Ernst Ludwig Kirchner (1880-1938)</h3>
+                        <p>Fundador de Die Brücke. Su pintura refleja la vida urbana y la ansiedad de la modernidad con colores intensos y figuras distorsionadas, convirtiéndose en uno de los máximos representantes del expresionismo alemán.</p>
+                        <button class="btn-ver-mas-artista" onclick="window.open('https://www.google.com/search?q=Ernst+Ludwig+Kirchner', '_blank')">Ver más</button>
+                    </div>
+                </div>
+                <div class="artista-card">
+                    <img src="imagenes/wassilykandinsky.jpg" alt="Retrato de Wassily Kandinsky">
+                    <div class="artista-info">
+                        <h3>Wassily Kandinsky (1866-1944)</h3>
+                        <p>Pintor ruso y miembro de Der Blaue Reiter. Considerado pionero del arte abstracto, exploró la relación entre color, música y espiritualidad, buscando expresar emociones más allá de la realidad visible.</p>
+                        <button class="btn-ver-mas-artista" onclick="window.open('https://www.google.com/search?q=Wassily+Kandinsky', '_blank')">Ver más</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-item">
+                <i class="fas fa-phone"></i>
+                <p>+52 999 123 4567</p>
+            </div>
+            <div class="footer-item social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+            <div class="footer-item">
+                <i class="fas fa-envelope"></i>
+                <p>contacto@expresarte.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 ExpresArte – Todos los derechos reservados</p>
+        </div>
+    </footer>
+    <script>
+        const navToggle = document.querySelector(".nav-toggle");
+        const navMenu = document.querySelector(".nav ul");
+
+        navToggle.addEventListener("click", () => {
+            navMenu.classList.toggle("nav-menu_visible");
+
+            if (navMenu.classList.contains("nav-menu_visible")) {
+                navToggle.setAttribute("aria-label", "Cerrar menú");
+            } else {
+                navToggle.setAttribute("aria-label", "Abrir menú");
+            }
+        });
+    </script>
+</body>
+</html>
